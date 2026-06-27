@@ -1,0 +1,13 @@
+# Ruff config for the Agent Guardrail project.
+# Install: pip install ruff  (or: uv tool install ruff)
+# Lint:    ruff check .
+# Format:  ruff format .   (also runs automatically on edit via the PostToolUse hook)
+
+line-length = 100
+target-version = "py311"
+
+[lint]
+# pycodestyle errors+warnings, pyflakes, isort, pyupgrade, bugbear.
+select = ["E", "W", "F", "I", "UP", "B"]
+# B008: FastAPI's Body(...)/Header(...)/Depends(...) in defaults is the intended idiom.
+ignore = ["B008"]
